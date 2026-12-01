@@ -1,1 +1,1 @@
-This is the algorithm reproduction for MISSL
+This is the algorithm reproduction for Bert4Rec
